@@ -2,6 +2,10 @@
 
 **A flipbook animation skill for AI agents.** A small paper pad on a desk, a thumb that lets the pages go, and a pencil drawing on each one. Pages bend, fly and pile up behind, lines tremble because each page is drawn again, and there is a number in every corner. All in code: no image generator and no footage.
 
+<p align="center"><a href="https://skillshubmcp.com/en/skill/videos/"><img src="https://raw.githubusercontent.com/costacx/claymation/main/media/skillshub-videos-en.jpg" width="800" alt="SkillsHub MCP: Claude skills for making videos. Styles, skills and tools to create, animate and edit"></a></p>
+
+<p align="center"><b>Looking for many more styles?</b> Visit <a href="https://skillshubmcp.com/en/skill/videos/">SkillsHub MCP</a>: visual styles, skills and tools to create, animate and edit videos with Claude, each one with its own page.</p>
+
 <p align="center"><img src="media/demo.webp" width="300" alt="A thumb flips a paper pad. A pencil robot is born from a dot, runs, jumps cactuses, falls, flies with a red balloon and turns the last page itself"></p>
 
 <p align="center"><a href="media/demo.mp4">Watch the full video with sound</a></p>
@@ -109,3 +113,9 @@ They install the same way: `npx skills add costacx/<name>`.
 Made by Ricardo Xalma, [CostaCX](https://costacx.com).
 
 MIT licensed. See [NOTICE](NOTICE.md) for the font and the CostaCX brand.
+
+## ¿Hablas español?
+
+<p align="center"><a href="https://skillshubmcp.com/skill/videos/"><img src="https://raw.githubusercontent.com/costacx/claymation/main/media/skillshub-videos-es.jpg" width="800" alt="SkillsHub MCP: skills de Claude para hacer vídeos. Estilos, skills y herramientas para crear, animar y editar"></a></p>
+
+<p align="center"><b>¿Buscas muchos más estilos?</b> Entra en <a href="https://skillshubmcp.com/skill/videos/">SkillsHub MCP</a>: estilos visuales, skills y herramientas para crear, animar y editar vídeos con Claude, cada uno con su ficha.</p>
